@@ -1,1 +1,52 @@
-# myfirstproj
+Problems to address:
+
+Which stations are overutilized and may require capacity expansion
+Which stations are underutilized and need operational improvement
+Are available plugs being efficiently used across locations
+What is the load distribution across districts and stations
+KPIs to track:
+
+Number of sessions per station
+Average utilization per station (sessions per plug)
+Plugs count vs actual usage
+Average kWh per station
+District wise station density
+Sessions per plug ratio
+ 
+
+Page 3: Customer and Demand Behavior
+Problems to address:
+
+What type of customers contribute most to usage and revenue
+How does income tier influence charging behavior
+What are the usage patterns across different EV models and battery capacities
+Are there segments with high potential but low engagement
+KPIs to track:
+
+Unique customers count
+Sessions per customer
+Average kWh per customer
+Revenue per customer
+Usage by income tier
+Usage by car model and battery capacity
+ 
+
+Page 4: Financial Performance and Expansion Strategy (ROI Focus)
+Problems to address:
+
+Which districts and projects deliver the highest ROI
+What is the payback period for different charging setups
+How do costs such as CAPEX, land lease, and infrastructure impact profitability
+Which locations should be prioritized for new station deployment based on demand and ROI
+What is the gap between existing infrastructure and projected EV demand
+KPIs to track:
+
+Total CAPEX per project
+Annual revenue and EBITDA
+Payback period (with and without subsidy)
+5 year ROI percentage
+Existing stations vs projected EVs
+Demand supply gap (projected EVs vs projected plugs)
+Priority tier classification
+ 
+
